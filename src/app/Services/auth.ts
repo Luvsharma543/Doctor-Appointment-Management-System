@@ -8,7 +8,9 @@ import { Router } from '@angular/router';
 })
 export class Auth {
 
-  private baseUrl = 'https://localhost:7122/api/Auth'; // API base URL
+  private baseUrl = 'https://doctorAppointmentMgmt.bsite.net/api/Auth'; 
+
+  // private baseUrl = 'https://localhost:7122/api/Auth'; 
 
   constructor(private http: HttpClient,private router: Router) {}
   

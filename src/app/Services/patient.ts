@@ -9,7 +9,9 @@ import { Feedback } from '../Models/feedBack';
 })
 export class Patient {
   
-  private baseUrl = 'https://localhost:7122/api/Patient'; // API base URL
+  private baseUrl = 'https://doctorAppointmentMgmt.bsite.net/api/Patient'; 
+
+  // private baseUrl = 'https://localhost:7122/api/Patient'; 
 
   constructor(private http:HttpClient) { }
 

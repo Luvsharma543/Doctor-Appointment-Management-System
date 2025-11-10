@@ -10,7 +10,9 @@ import { StatusDto } from '../Models/statusDto';
 })
 export class Doctor {
   
-  private baseUrl = 'https://localhost:7122/api/Doctor'; // API base URL
+  private baseUrl = 'https://doctorAppointmentMgmt.bsite.net/api/Doctor';
+    
+  // private baseUrl = 'https://localhost:7122/api/Doctor';  
 
   doctorId : number =0;
   appointments: Appointment[] = [];

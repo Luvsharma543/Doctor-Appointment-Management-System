@@ -8,7 +8,10 @@ import { Observable } from 'rxjs';
 export class Payment {
   constructor(private http: HttpClient) {}
 
-  private baseUrl = 'https://localhost:7122/api/Payments'; 
+  private baseUrl = 'https://doctorAppointmentMgmt.bsite.net/api/Payments';
+
+  // private baseUrl = 'https://localhost:7122/api/Payments'; 
+
   createOrder(data: { appointmentId: number; amount: number }): Observable<any> {
     return this.http.post(`${this.baseUrl}/create-order`, data);
   }

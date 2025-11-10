@@ -7,7 +7,9 @@ import { Observable } from 'rxjs';
 })
 export class Admin {
   
-    private baseUrl = 'https://localhost:7122/api/Admin'; // API base URL
+    private baseUrl = 'https://doctorAppointmentMgmt.bsite.net/api/Admin';
+
+   //  private baseUrl = 'https://localhost:7122/api/Admin';
     
      constructor(private http: HttpClient) {}
 
