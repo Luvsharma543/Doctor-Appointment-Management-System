@@ -1,0 +1,222 @@
+<form action="" (ngSubmit)="onRegister()">
+<body>
+  <div class="floating-shapes">
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+  </div>
+  
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-sm-11 col-md-10 col-lg-8 col-xl-7">
+        <div class="card border-0 rounded-4 register-card">
+          <div class="card-body p-4 p-sm-5">
+            <form (ngSubmit)="onRegister()">
+              <!-- Header -->
+              <div class="text-center mb-4">
+                <h2 class="fw-bold mb-2 gradient-text">Create Doctor</h2>
+                <p class="text-muted">Join us today and get started</p>
+              </div>
+
+              <!-- Personal Information Section -->
+              <div class="row g-3">
+                <!-- Full Name -->
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label fw-semibold">
+                    <i class="bi bi-person icon-gradient me-2"></i>Full Name
+                  </label>
+                  <input 
+                    type="text" 
+                    class="form-control form-control-lg rounded-3" 
+                    name="fullName" 
+                    [(ngModel)]="fullName" 
+                    id="fullName" 
+                    placeholder="Enter your full name"
+                    required
+                  >
+                </div>
+
+                <!-- Email -->
+                <div class="col-md-6">
+                  <label for="email" class="form-label fw-semibold">
+                    <i class="bi bi-envelope icon-gradient me-2"></i>Email Address
+                  </label>
+                  <input 
+                    type="email" 
+                    class="form-control form-control-lg rounded-3" 
+                    name="email" 
+                    [(ngModel)]="email" 
+                    id="email" 
+                    placeholder="Enter your email"
+                    required
+                  >
+                </div>
+
+                <!-- Password -->
+                <div class="col-md-6">
+                  <label for="password" class="form-label fw-semibold">
+                    <i class="bi bi-lock icon-gradient me-2"></i>Password
+                  </label>
+                  <input 
+                    type="password" 
+                    class="form-control form-control-lg rounded-3" 
+                    name="password" 
+                    [(ngModel)]="password" 
+                    id="password" 
+                    placeholder="Create a password"
+                    required
+                  >
+                </div>
+
+                <!-- Phone Number -->
+                <div class="col-md-6">
+                  <label for="phoneNo" class="form-label fw-semibold">
+                    <i class="bi bi-telephone icon-gradient me-2"></i>Phone Number
+                  </label>
+                  <input 
+                    type="tel" 
+                    name="phoneNo" 
+                    class="form-control form-control-lg rounded-3" 
+                    [(ngModel)]="phoneNo" 
+                    id="phoneNo" 
+                    placeholder="Enter your phone"
+                    required
+                  >
+                </div>
+
+                <!-- Gender -->
+                <div class="col-md-6">
+                  <label for="gender" class="form-label fw-semibold">
+                    <i class="bi bi-gender-ambiguous icon-gradient me-2"></i>Gender
+                  </label>
+                  <select 
+                    name="gender" 
+                    [(ngModel)]="gender" 
+                    class="form-select form-select-lg rounded-3"
+                    id="gender"
+                    required
+                  >
+                    <option value="" disabled selected>-- Select Gender --</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <!-- Age -->
+                <div class="col-md-6">
+                  <label for="experience" class="form-label fw-semibold">
+                    <i class="bi bi-calendar-event icon-gradient me-2"></i>Experience
+                  </label>
+                  <input 
+                    type="number" 
+                    name="experience" 
+                    class="form-control form-control-lg rounded-3" 
+                    [(ngModel)]="experience" 
+                    id="experience" 
+                    placeholder="Enter your experience in years"
+                    required
+                  >
+                </div>
+
+                <!-- Profile Picture -->
+                <div class="col-12">
+                  <label for="profilePic" class="form-label fw-semibold">
+                    <i class="bi bi-image icon-gradient me-2"></i>Profile Picture
+                  </label>
+                  <input 
+                    type="file" 
+                    class="form-control form-control-lg rounded-3" 
+                    (change)="onFileChange($event)" 
+                    id="profilePic"
+                    accept="image/*"
+                  >
+                </div>
+              </div>
+
+              <!-- Address Section Divider -->
+              <div class="section-divider text-center">
+                <span>Other Information</span>
+              </div>
+
+              <div class="row g-3">
+                <!-- Qualification-->
+                <div class="col-12">
+                  <label for="qualification" class="form-label fw-semibold">
+                    <i class="bi bi-signpost icon-gradient me-2"></i>Qualification
+                  </label>
+                  <input 
+                    type="text" 
+                    name="qualification" 
+                    class="form-control form-control-lg rounded-3" 
+                    [(ngModel)]="qualification" 
+                    id="qualification" 
+                    placeholder="Enter your Qualification"
+                    required
+                  >
+                </div>
+
+                <!-- Fees -->
+                <div class="col-md-6">
+                  <label for="fees" class="form-label fw-semibold">
+                    <i class="bi bi-building icon-gradient me-2"></i>Fees
+                  </label>
+                  <input 
+                    type="text" 
+                    name="fees" 
+                    class="form-control form-control-lg rounded-3" 
+                    [(ngModel)]="fees" 
+                    id="fees" 
+                    placeholder="Enter your Fees"
+                    required
+                  >
+                </div>
+
+                <!--Speciality  -->
+                <div class="col-md-6">
+                  <label for="specialty" class="form-label fw-semibold">
+                    <i class="bi bi-map icon-gradient me-2"></i>Speciality
+                  </label>
+                  <select 
+                    
+                    id="specialty" 
+                    name="specialty" 
+                    [(ngModel)]="speciality" 
+                    class="form-control form-control-lg rounded-3"
+                    required
+                    >
+                    <option value="" disabled selected>--Select Speciality--</option>
+                    <option value="Cardiologist">Cardiologist</option>
+                    <option value="Dermatologist">Dermatologist</option>
+                    <option value="Neurologist">Neurologist</option>
+                    <option value="Pediatrician">Pediatrician</option>
+                    <option value="Dentist">Dentist</option>
+                    <option value="Orthopedic">Orthopedic</option>
+                    <option value="Psychiatrist">Psychiatrist</option>
+                    <option value="Gynecologist">Gynecologist</option>
+                    <option value="ENT">ENT</option>
+                </select>
+                </div>
+              </div>
+
+              <!-- Register Button -->
+              <button type="submit" class="btn btn-lg w-100 rounded-3 fw-semibold btn-register mt-4">
+                Create Account
+                <i class="bi bi-arrow-right ms-2"></i>
+              </button>
+
+              <!-- Sign In Link -->
+              <div class="text-center mt-4 pt-3 border-top">
+                <p class="text-muted mb-0">
+                  Already have an account? 
+                  <a routerLink="/login" class="link-gradient text-decoration-none fw-semibold">Sign in</a>
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</form>
